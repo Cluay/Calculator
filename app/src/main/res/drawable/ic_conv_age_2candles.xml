@@ -1,0 +1,49 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Cake plate / base -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M3.5,20L20.5,20"
+        android:strokeWidth="1.8"
+        android:strokeColor="#FF000000"
+        android:strokeLineCap="round" />
+    <!-- Cake body -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M5,11.5L19,11.5A1.5,1.5 0,0 1,20.5 13L20.5,20L3.5,20L3.5,13A1.5,1.5 0,0 1,5 11.5Z"
+        android:strokeWidth="1.8"
+        android:strokeColor="#FF000000"
+        android:strokeLineJoin="round" />
+    <!-- Frosting wavy line -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M3.5,15.5Q5.6,17.2 7.75,15.5Q9.9,13.8 12,15.5Q14.1,17.2 16.25,15.5Q18.4,13.8 20.5,15.5"
+        android:strokeWidth="1.6"
+        android:strokeColor="#FF000000"
+        android:strokeLineCap="round" />
+    <!-- Left candle stick (2 candles total) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M9,11.5L9,7.5"
+        android:strokeWidth="1.8"
+        android:strokeColor="#FF000000"
+        android:strokeLineCap="round" />
+    <!-- Right candle stick (2 candles total) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M15,11.5L15,7.5"
+        android:strokeWidth="1.8"
+        android:strokeColor="#FF000000"
+        android:strokeLineCap="round" />
+    <!-- Left flame -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M9,3.2C10.1,4.4 10.1,5.6 9,6C7.9,5.6 7.9,4.4 9,3.2Z" />
+    <!-- Right flame -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M15,3.2C16.1,4.4 16.1,5.6 15,6C13.9,5.6 13.9,4.4 15,3.2Z" />
+</vector>

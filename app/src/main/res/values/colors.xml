@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_green">#FF16A34A</color>
+    <color name="primary_green_dark">#FF15803D</color>
+    <color name="primary_green_light">#FFDCFCE7</color>
+    <color name="teal_accent">#FF0F766E</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

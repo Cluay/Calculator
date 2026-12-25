@@ -1,0 +1,37 @@
+# Android build files
+.gradle/
+build/
+**/build/
+.kotlin/
+
+# Android Studio
+.idea/
+*.iml
+.DS_Store
+captures/
+
+# Local machine configuration
+local.properties
+
+# Firebase configuration
+google-services.json
+**/google-services.json
+
+# Signing keys
+*.jks
+*.keystore
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Local backups and release artifacts
+backup-before-analytics-events/
+release-backup/
+*.aab
+mapping.txt
+
+# Exclude temporary backup files
+app/src/main/AndroidManifest.xml.backup
+app/src/main/java/com/example/ui/converters/ConvertersHubScreen.kt.bak

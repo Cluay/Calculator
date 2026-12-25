@@ -1,0 +1,57 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Calendar body -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M6,5.5L18,5.5A2,2 0,0 1,20 7.5L20,18A2,2 0,0 1,18 20L6,20A2,2 0,0 1,4 18L4,7.5A2,2 0,0 1,6 5.5Z"
+        android:strokeWidth="1.8"
+        android:strokeColor="#FF000000"
+        android:strokeLineJoin="round" />
+    <!-- Top header divider -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M4,9.8L20,9.8"
+        android:strokeWidth="1.6"
+        android:strokeColor="#FF000000" />
+    <!-- Two top rings -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M8.5,3.5L8.5,6.5"
+        android:strokeWidth="1.8"
+        android:strokeColor="#FF000000"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M15.5,3.5L15.5,6.5"
+        android:strokeWidth="1.8"
+        android:strokeColor="#FF000000"
+        android:strokeLineCap="round" />
+    <!-- 2x2 Mi-style dots/dashes inside calendar -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M7.6,13.2L9.4,13.2"
+        android:strokeWidth="1.9"
+        android:strokeColor="#FF000000"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M14.6,13.2L16.4,13.2"
+        android:strokeWidth="1.9"
+        android:strokeColor="#FF000000"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M7.6,16.7L9.4,16.7"
+        android:strokeWidth="1.9"
+        android:strokeColor="#FF000000"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M14.6,16.7L16.4,16.7"
+        android:strokeWidth="1.9"
+        android:strokeColor="#FF000000"
+        android:strokeLineCap="round" />
+</vector>

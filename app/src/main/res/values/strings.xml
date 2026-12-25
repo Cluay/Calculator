@@ -1,0 +1,229 @@
+<resources>
+    <string name="app_name">Calculator</string>
+
+    <!-- Navigation & Top Shell -->
+    <string name="cd_toggle_scientific">Toggle scientific keypad</string>
+    <string name="cd_tab_calculator">Calculator</string>
+    <string name="cd_tab_converters">Unit converters</string>
+    <string name="cd_tab_finance">Finance calculators</string>
+    <string name="cd_more_options">Settings and more options</string>
+    <string name="cd_navigate_back">Back</string>
+
+    <!-- Menu & Settings -->
+    <string name="menu_history">History</string>
+    <string name="menu_theme">Theme</string>
+    <string name="menu_haptics">Haptic feedback</string>
+    <string name="theme_system">System default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="history_title">Calculation history</string>
+    <string name="history_clear">Clear all</string>
+    <string name="history_empty">No calculations yet</string>
+    <string name="history_empty_tip">Tap = in the calculator to save expressions here</string>
+
+    <!-- Calculator -->
+    <string name="calc_all_clear">AC</string>
+    <string name="cd_all_clear">All clear</string>
+    <string name="cd_backspace">Backspace</string>
+    <string name="cd_divide">Divide</string>
+    <string name="cd_multiply">Multiply</string>
+    <string name="cd_subtract">Subtract</string>
+    <string name="cd_add">Add</string>
+    <string name="cd_equals">Equals</string>
+    <string name="cd_decimal">Decimal point</string>
+    <string name="cd_percent">Percent</string>
+    <string name="cd_switch_scientific">Switch to scientific calculator</string>
+    <string name="cd_switch_standard">Switch to standard calculator</string>
+    <string name="calc_error">Error</string>
+
+    <!-- Converters Hub -->
+    <string name="converter_age">Age</string>
+    <string name="converter_area">Area</string>
+    <string name="converter_bmi">BMI</string>
+    <string name="converter_data">Data</string>
+    <string name="converter_date">Date</string>
+    <string name="converter_discount">Discount</string>
+    <string name="converter_length">Length</string>
+    <string name="converter_mass">Mass</string>
+    <string name="converter_numeral">Numeral system</string>
+    <string name="converter_speed">Speed</string>
+    <string name="converter_temperature">Temperature</string>
+    <string name="converter_time">Time</string>
+    <string name="converter_volume">Volume</string>
+
+    <!-- Finance Hub -->
+    <string name="finance_currency">Currency</string>
+    <string name="finance_gst">GST</string>
+    <string name="finance_investment">Investment</string>
+    <string name="finance_loan">Loan</string>
+    <string name="finance_cagr">CAGR</string>
+
+    <!-- Currency Converter -->
+    <string name="currency_title">Currency converter</string>
+    <string name="currency_from">From</string>
+    <string name="currency_to">To</string>
+    <string name="currency_swap">Swap currencies</string>
+    <string name="currency_search_hint">Search currency, code, or symbol</string>
+    <string name="currency_search_empty">No matching currencies found</string>
+    <string name="currency_daily_disclosure">Daily reference rates (updated once every 24h)</string>
+    <string name="currency_updated_format">Updated %1$s</string>
+    <string name="currency_cached_offline">Offline • Using cached daily rates</string>
+    <string name="currency_attribution">Rates by Exchange Rate API</string>
+    <string name="currency_retry">Retry</string>
+    <string name="currency_loading">Fetching global exchange rates…</string>
+    <string name="currency_refresh">Refresh exchange rates</string>
+    <string name="currency_select">Select currency</string>
+
+    <!-- GST Calculator -->
+    <string name="gst_title">GST</string>
+    <string name="gst_original_price">Original price</string>
+    <string name="gst_label">GST</string>
+    <string name="gst_final_price">Final price</string>
+    <string name="gst_cgst_sgst_format">CGST/SGST: %1$s</string>
+
+    <!-- Loan Calculator -->
+    <string name="loan_title">Loan calculator</string>
+    <string name="loan_principal">Principal</string>
+    <string name="loan_principal_hint">Enter amount</string>
+    <string name="loan_interest">Interest (percentage)</string>
+    <string name="loan_interest_hint">Enter annual rate</string>
+    <string name="loan_tenure">Loan tenure</string>
+    <string name="loan_monthly_emi">Monthly EMI</string>
+    <string name="loan_total_interest">Total interest</string>
+    <string name="loan_total_payment">Total payment</string>
+    <string name="action_calculate">Calculate</string>
+    <string name="action_reset">Clear / Reset</string>
+    <string name="action_done">Done</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="loan_years_label">Years</string>
+    <string name="loan_months_label">Months</string>
+
+    <!-- Investment Calculator -->
+    <string name="investment_title">Investment</string>
+    <string name="investment_lumpsum">Lumpsum</string>
+    <string name="investment_amount_lumpsum">Total investment</string>
+    <string name="investment_rate">Expected return (% p.a.)</string>
+    <string name="investment_duration">Duration (years)</string>
+    <string name="investment_invested">Invested amount</string>
+    <string name="investment_returns">Est. returns</string>
+    <string name="investment_total">Total value</string>
+
+    <!-- CAGR Calculator -->
+    <string name="cagr_title">CAGR calculator</string>
+    <string name="cagr_initial_value">Initial investment value</string>
+    <string name="cagr_initial_hint">Enter initial amount</string>
+    <string name="cagr_final_value">Final investment value</string>
+    <string name="cagr_final_hint">Enter final amount</string>
+    <string name="cagr_duration">Investment duration (years)</string>
+    <string name="cagr_duration_hint">Enter years</string>
+    <string name="cagr_result_label">Compound annual growth rate</string>
+    <string name="cagr_initial_label">Initial value</string>
+    <string name="cagr_final_label">Final value</string>
+    <string name="cagr_duration_label">Duration</string>
+    <string name="cagr_years_format">%1$s yrs</string>
+    <string name="cagr_year_single_format">%1$s yr</string>
+    <string name="cagr_absolute_change">Absolute change</string>
+    <string name="cagr_total_return">Total return</string>
+    <string name="cagr_formula_note">Formula: [(Final / Initial)^(1 / Years) − 1] × 100</string>
+    <string name="cagr_error_empty_initial">Please enter an initial investment value.</string>
+    <string name="cagr_error_empty_final">Please enter a final investment value.</string>
+    <string name="cagr_error_empty_duration">Please enter an investment duration in years.</string>
+    <string name="cagr_error_invalid_number">Please enter valid numeric values.</string>
+    <string name="cagr_error_initial_non_positive">Initial investment value must be greater than zero.</string>
+    <string name="cagr_error_final_negative">Final investment value cannot be negative.</string>
+    <string name="cagr_error_duration_non_positive">Investment duration must be greater than zero.</string>
+    <string name="cagr_error_overflow">Result is out of valid range. Please check your inputs.</string>
+
+    <!-- Specialized Converters -->
+    <string name="age_birth_date">Date of birth</string>
+    <string name="age_target_date">Today / Target date</string>
+    <string name="age_years">Years</string>
+    <string name="age_months">Months</string>
+    <string name="age_days">Days</string>
+    <string name="age_next_birthday">Next birthday</string>
+    <string name="age_summary">Summary</string>
+
+    <string name="date_from">From</string>
+    <string name="date_to">To</string>
+    <string name="date_difference">Difference</string>
+
+    <string name="bmi_weight">Weight</string>
+    <string name="bmi_height">Height</string>
+    <string name="bmi_result">Your BMI</string>
+    <string name="bmi_underweight">Underweight</string>
+    <string name="bmi_normal">Normal</string>
+    <string name="bmi_overweight">Overweight</string>
+    <string name="bmi_obese">Obese</string>
+
+    <string name="discount_original">Original price</string>
+    <string name="discount_percent">Discount (% off)</string>
+    <string name="discount_final">Final price</string>
+    <string name="discount_saved">You save</string>
+
+    <!-- New Calculator & Converter Features -->
+    <string name="cd_square_root">Square root</string>
+    <string name="cd_swap_units">Swap units</string>
+    <string name="area_mode_units">Unit convert</string>
+    <string name="area_mode_stretch">Stretch (L × W)</string>
+    <string name="area_stretch_length">Length stretch</string>
+    <string name="area_stretch_width">Width stretch</string>
+    <string name="area_stretch_result">Stretched area</string>
+    <string name="age_happy_birthday">Happy Birthday!</string>
+    <string name="age_celebrate_today">Wishing you a joyful birthday today!</string>
+    <string name="age_countdown_subtitle">Candle countdown: %1$d days until your next birthday</string>
+    <string name="age_milestone_candles">Milestone candles</string>
+    <string name="age_today_label">Today</string>
+    <string name="age_years_lower">years</string>
+    <string name="age_year_lower">year</string>
+    <string name="age_months_days_format">%1$d months | %2$d days</string>
+    <string name="age_birthday_today_short">Today!</string>
+    <string name="age_summary_weeks">Weeks</string>
+    <string name="age_summary_hours">Hours</string>
+    <string name="age_summary_minutes">Minutes</string>
+    <string name="age_powered_by">Powered by Cluay Calculator</string>
+    <string name="age_add_to_calendar">Add to Calendar</string>
+    <string name="age_share">Share</string>
+    <string name="age_calendar_event_title">Birthday</string>
+    <string name="age_no_calendar_app">No calendar app found on this device.</string>
+    <string name="age_share_template">Age: %1$d years (%2$d months | %3$d days)\nNext birthday: %4$s (%5$s)\nTotal: %6$s months, %7$s weeks, %8$s days, %9$s hours, %10$s minutes\n\nCalculated with Cluay Calculator</string>
+    <string name="numeral_hash_subtitle">Prefix # • Base-N Converter</string>
+    <string name="cd_calendar_select">Select date from calendar</string>
+    <string name="date_swap">Swap dates</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_brand_top">Cluay</string>
+    <string name="splash_tagline">Precision for Everyday India</string>
+    <string name="splash_made_in_india">Made in India.</string>
+    <string name="splash_made_for_india">Made for India.</string>
+    <string name="splash_footer">A Product by Cluay Techlabs</string>
+    <string name="splash_get_started">Get Started</string>
+
+    <!-- About & Privacy -->
+    <string name="menu_about">About</string>
+    <string name="about_section_header">ABOUT CALCULATOR</string>
+    <string name="about_privacy_policy">Privacy Policy</string>
+    <string name="about_privacy_policy_body">Smart Calculator is designed with your privacy in mind. All standard, scientific, finance, and unit calculations run locally on your device. Calculation history and app preferences are stored only on your device and are never uploaded to external servers. We do not collect personal information (such as your name, email, or phone number).\n\nTo improve app stability and performance, the app uses Google Firebase Analytics to collect anonymous usage data—such as screen views, device info, approximate location (country/city from IP), and technical identifiers (Firebase Instance ID / AAID). All analytics data is encrypted in transit over HTTPS/TLS. When you open the Currency converter, the app fetches publicly available daily exchange rates over a secure HTTPS connection without sending personal information.</string>
+    <string name="about_withdrawal_consent">Withdrawal of consent</string>
+    <string name="about_withdrawal_body">By toggling off this switch, you withdraw your consent for Google Firebase Analytics in Smart Calculator. We do not collect personal information (such as your name, email, or phone number) or send your calculations and history to external servers. Turning this off stops the app from logging new analytics data, such as screen views, device info, and technical identifiers. Your calculations remain stored locally on your device until you clear app data or uninstall the app.</string>
+    <string name="about_withdraw_action">Withdraw</string>
+    <string name="about_consent_withdrawn_toast">Consent withdrawn.</string>
+    <string name="about_consent_restored_toast">Consent enabled.</string>
+
+    <!-- Floating Mini Calculator & Overlay -->
+    <string name="cd_minimize_calculator">Minimize to floating calculator</string>
+    <string name="cd_maximize_calculator">Maximize calculator</string>
+    <string name="cd_float_over_apps">Float over other apps</string>
+    <string name="cd_close_mini_calculator">Close floating calculator</string>
+    <string name="cd_floating_opacity">Change transparency</string>
+    <string name="mini_calc_title">Mini Calculator</string>
+    <string name="mini_pip_hint">Live display mode</string>
+    <string name="mini_pip_unavailable">Floating window is not supported on this device.</string>
+    <string name="overlay_perm_title">Float over other apps</string>
+    <string name="overlay_perm_body">Allow "Display over other apps" so the calculator can minimize to a working floating window while you use WhatsApp, Chrome, or other apps.</string>
+    <string name="overlay_perm_allow">Allow &amp; Float</string>
+    <string name="overlay_perm_in_app">Use inside app</string>
+    <string name="overlay_notif_channel">Floating Calculator</string>
+    <string name="overlay_notif_title">Calculator is running</string>
+    <string name="overlay_notif_text">Tap to return to full screen</string>
+    <string name="overlay_notif_close">Close</string>
+</resources>

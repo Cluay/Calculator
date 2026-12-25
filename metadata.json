@@ -1,0 +1,6 @@
+{
+  "name": "Calculator",
+  "description": "A tactile calculator, unit converter, and finance suite with standard, scientific, currency, GST, and loan tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

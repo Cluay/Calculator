@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Outer isometric rounded cube -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M12,3.8L19,7.4A1.5,1.5 0,0 1,19.8 8.7L19.8,15.3A1.5,1.5 0,0 1,19 16.6L12,20.2L5,16.6A1.5,1.5 0,0 1,4.2 15.3L4.2,8.7A1.5,1.5 0,0 1,5 7.4Z"
+        android:strokeWidth="1.8"
+        android:strokeColor="#FF000000"
+        android:strokeLineJoin="round" />
+    <!-- Curved/Y inner front edge matching Mi Calculator Volume icon -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M4.6,8.2Q12,12.1 19.4,8.2"
+        android:strokeWidth="1.7"
+        android:strokeColor="#FF000000"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M12,10.3L12,20.2"
+        android:strokeWidth="1.7"
+        android:strokeColor="#FF000000"
+        android:strokeLineCap="round" />
+</vector>
